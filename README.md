@@ -8,7 +8,7 @@ Seorang Web Developer yang antusias mempelajari teknologi baru.
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 
 ### 📊 Statistik GitHub Saya
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME_GITHUB_ANDA&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ibnuwardhona-coder&show_icons=true&theme=radical)
 
 ### 📫 Hubungi Saya
 * LinkedIn: https://www.linkedin.com/in/ibnu-wardhona-25b70224a/?originalSubdomain=id
